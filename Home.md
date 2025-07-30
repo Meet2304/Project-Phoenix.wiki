@@ -10,10 +10,16 @@ The Phoenix is a creature of legend—consumed by flame, only to rise again from
 
 ## Resources
 
-| **Title**               | **Link**                                                                                   | **Description**                                            |
-|-------------------------|--------------------------------------------------------------------------------------------|------------------------------------------------------------|
-| Github Repository       | [Github Repository](<https://github.com/Meet2304/Project-Phoenix>)                                                   | Link to the Github repo with the primary code base         |
-| Github Wiki             | [Github Wiki](<https://github.com/Meet2304/Project-Phoenix/wiki>)                                                         | Link to the Github Wiki to store the primary documentation |
-| Github Project          | [Github Project](<https://github.com/users/Meet2304/projects/6>)                                                   | Link to the Github Project for project management (access required) |
-| Drive Link              | [6_Project Phoenix_Cervical Cancer Cell Classification](<https://drive.google.com/drive/folders/1qyZ93SBrqKqe_7UNcH44WZ5pC1qHEgmY?usp=sharing>)              | Link to the primary Google Drive to store project documents |
-| Literature Review       | [Project Phoenix_Literature Review](<https://docs.google.com/spreadsheets/u/0/d/1PKJgi1vbs1eIfi1jfeyKFa7bwDTzubTYdLA9tHSc38Q/edit>)                             | Link to the Google Sheets with details for literature review |
+| **Title**                   | **Description**                                                             | **Link** |
+|----------------------------|------------------------------------------------------------------------------|----------|
+| Github Repository          | Link to the Github repo with the primary code base                          | [Github Repository](https://github.com/Meet2304/Project-Phoenix) |
+| Github Wiki                | Link to the Github Wiki to store the primary project documentation          | [Github Wiki](https://github.com/Meet2304/Project-Phoenix/wiki) |
+| Github Project             | Link to the Github Project for Project Management (Will need access)        | [Github Project](https://github.com/users/Meet2304/projects/6) |
+| Drive Link                 | Link to the primary Google Drive to store all project related documents      | [6_Project Phoenix_Cervical Cancer Cell Classification](https://drive.google.com/drive/folders/1qyZ93SBrqKqe_7UNcH44WZ5pC1qHEgmY?usp=sharing) |
+| Literature Review          | Link to the Google Sheets with the details for Literature Review             | [Project Phoenix_Literature Review](https://docs.google.com/spreadsheets/u/0/d/1PKJgi1vbs1eIfi1jfeyKFa7bwDTzubTYdLA9tHSc38Q/edit) |
+| SipakMed Dataset           | Link to the SipakMed cervical cancer dataset                                | [SipakMed Cervical Cancer Dataset](https://www.kaggle.com/datasets/prahladmehandiratta/cervical-cancer-largest-dataset-sipakmed) |
+| Herlev Dataset             | Link to the Herlev cervical cancer dataset                                  | [Herlev Dataset](https://www.kaggle.com/datasets/yuvrajsinhachowdhury/herlev-dataset/data) |
+| The Cancer Imaging Archive | Link to The Cancer Imaging Archive dataset                                  | [TCGA-CESC - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/tcga-cesc/) |
+| Notebook LM                | Link to the Project Phoenix Notebook for research                           | [Project Phoenix Notebook LM](https://notebooklm.google.com/notebook/d05b9dfd-e9a0-4713-8b3e-0deb3e68c525) |
+
+
