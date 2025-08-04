@@ -21,5 +21,7 @@ The Phoenix is a creature of legend—consumed by flame, only to rise again from
 | Herlev Dataset             | Link to the Herlev cervical cancer dataset                                  | [Herlev Dataset](https://www.kaggle.com/datasets/yuvrajsinhachowdhury/herlev-dataset/data) |
 | The Cancer Imaging Archive | Link to The Cancer Imaging Archive dataset                                  | [TCGA-CESC - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/tcga-cesc/) |
 | Notebook LM                | Link to the Project Phoenix Notebook for research                           | [Project Phoenix Notebook LM](https://notebooklm.google.com/notebook/d05b9dfd-e9a0-4713-8b3e-0deb3e68c525) |
+| Cx22 Cervical Cell Nucleus Dataset                | Link to the Cx22 dataset with cervical cell nuclei labelling | [LGQ330/Cx22](https://github.com/LGQ330/Cx22) |
+| Cervix93 Cytology Dataset and the Baseline Method                | Link to the Cervix93 Cytology dataset with manually annotated cervical nuclei and grade labels | [Cervix93 Cytology Dataset and the Baseline Method](https://github.com/parham-ap/cytology_dataset) |
 
 
