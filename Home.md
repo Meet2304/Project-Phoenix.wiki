@@ -23,5 +23,6 @@ The Phoenix is a creature of legend—consumed by flame, only to rise again from
 | Notebook LM                | Link to the Project Phoenix Notebook for research                           | [Project Phoenix Notebook LM](https://notebooklm.google.com/notebook/d05b9dfd-e9a0-4713-8b3e-0deb3e68c525) |
 | Cx22 Cervical Cell Nucleus Dataset                | Link to the Cx22 dataset with cervical cell nuclei labelling | [LGQ330/Cx22](https://github.com/LGQ330/Cx22) |
 | Cervix93 Cytology Dataset and the Baseline Method                | Link to the Cervix93 Cytology dataset with manually annotated cervical nuclei and grade labels | [Cervix93 Cytology Dataset and the Baseline Method](https://github.com/parham-ap/cytology_dataset) |
+| Pretrained Backbone Comparison                | Link to the comparative study to determine which pretrained backbone would be the best fit for finetuning. | https://docs.google.com/spreadsheets/d/1qW631HXqweeaWLo3Vl7Xx9TkdgRCiWhrgoUwqRFlaZA/edit?usp=sharing |
 
 
